@@ -14,7 +14,7 @@ Esta sección reúne problemas de **cambio de monedas** (de *coin change* en ing
 
 ## Problemas
 
-| # | Problema | Variante / Enfoque | Memoización | Tabulación | Explicación |
+| # | Problema | Variante / Enfoque | Recursividad | Tabulación | Explicación |
 | - | -------- | ------------------ | :---------: | :--------: | :---------: |
 | 1 | Mínimo número de monedas | Minimizar cantidad de monedas (suministro ilimitado) | ✅ | ✅ | ✅ |
 | 2 | The Coin Change Problem (HackerRank) | Número de formas / combinaciones (suministro ilimitado, sin importar el orden) | | | |
