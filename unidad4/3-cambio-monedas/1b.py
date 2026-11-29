@@ -1,4 +1,4 @@
-# Mínimo número de monedas - Tabulación
+# Mínimo número de monedas - Tabulación 2D
 
 n, amount = map(int, input().split())
 coins = list(map(int, input().split()))

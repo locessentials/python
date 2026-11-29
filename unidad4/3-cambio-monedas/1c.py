@@ -1,10 +1,9 @@
-# Mínimo número de monedas - Tabulación
+# Mínimo número de monedas - Tabulación 1D
 
 n, amount = map(int, input().split())
 coins = list(map(int, input().split()))
 
-num_coins = [float("inf")] * (amount + 1)
-num_coins[0] = 0
+num_coins = [0] + [float("inf")] * amount
 
 for coin in coins:
     for a in range(coin, amount + 1):
