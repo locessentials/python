@@ -16,6 +16,7 @@ for row in range(n+1):
 for row in range(n + 1):
     matrix[row][0] = 0
 
+# Fill in the rows with 
 for row in range(1, n+1):
     coin = coins[row-1]
     for column in range(1, columns):

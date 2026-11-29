@@ -16,7 +16,7 @@ Esta sección reúne problemas de **cambio de monedas** (de *coin change* en ing
 
 | # | Problema | Variante / Enfoque | Memoización | Tabulación | Explicación |
 | - | -------- | ------------------ | :---------: | :--------: | :---------: |
-| 1 | Mínimo número de monedas | Minimizar cantidad de monedas (suministro ilimitado) | | | |
+| 1 | Mínimo número de monedas | Minimizar cantidad de monedas (suministro ilimitado) | ✅ | ✅ | |
 | 2 | The Coin Change Problem (HackerRank) | Número de formas / combinaciones (suministro ilimitado, sin importar el orden) | | | |
 | 3 | DP: Coin Change (HackerRank) | Número de formas / combinaciones (práctica extra con ejemplo detallado) | | | |
 | 4 | Número de permutaciones (formas ordenadas) | Contar secuencias donde el orden sí importa (1 + 2 ≠ 2 + 1) | | | |
