@@ -14,14 +14,14 @@ Esta sección reúne problemas de **cambio de monedas** (de *coin change* en ing
 
 ## Problemas
 
-| # | Problema | Variante / Enfoque | Recursividad | Tabulación | Explicación |
-| - | -------- | ------------------ | :---------: | :--------: | :---------: |
-| 1 | Mínimo número de monedas | Minimizar cantidad de monedas (suministro ilimitado) | ✅ | ✅ | ✅ |
-| 2 | The Coin Change Problem (HackerRank) | Número de formas / combinaciones (suministro ilimitado, sin importar el orden) | | | |
-| 3 | DP: Coin Change (HackerRank) | Número de formas / combinaciones (práctica extra con ejemplo detallado) | | | |
-| 4 | Número de permutaciones (formas ordenadas) | Contar secuencias donde el orden sí importa (1 + 2 ≠ 2 + 1) | | | |
-| 5 | Monedas limitadas | Cantidad limitada por moneda (o uso restringido) | | | |
-| 6 | Reconstruir las monedas usadas | Recuperar qué monedas forman la solución (camino / elección) | | | |
+| # | Problema | Variante / Enfoque | Código |
+| - | -------- | ------------------ | ------ |
+| 1 | Mínimo número de monedas | Minimizar el número de monedas (cantidad ilimitada) | Recursiva, tabulación en 2D y en 1D |
+| 2 | Cambio de monedas - cantidad ilimitada | Número de formas / combinaciones (sin importar el orden) | Tabulación en 2D y en 1D, y función para HackerRank |
+| 3 | Cambio de monedas - cantidad limitada | Número de formas / combinaciones (sin importar el orden) | |
+| 4 | Número de permutaciones (formas ordenadas) | Contar secuencias donde el orden sí importa (1 + 2 ≠ 2 + 1) | |
+| 5 | Monedas limitadas | Minimizar monedas cuando hay límite por denominación | |
+| 6 | Reconstruir las monedas usadas | Recuperar qué monedas forman la solución (rastreo de elecciones) | |
 
 ---
 

@@ -19,5 +19,5 @@ def solve(remaining, coins):                      # remaining amount
 
 print(solve(amount, coins))
 
-# Get-ChildItem 1test-[a-g].txt | Sort-Object Name | ForEach-Object { Get-Content $_.FullName | python 1a.py }
-# Get-Content 1test-h.txt | python 1a.py
+# Get-ChildItem test-[a-g].txt | Sort-Object Name | ForEach-Object { Get-Content $_.FullName | python 1a.py }
+# Get-Content test-h.txt | python 1a.py

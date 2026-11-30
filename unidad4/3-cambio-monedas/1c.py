@@ -12,5 +12,5 @@ for coin in coins:
 answer = num_coins[-1]
 print(-1 if answer == float("inf") else answer)
 
-# Get-ChildItem 1test-[a-h].txt | Sort-Object Name | ForEach-Object { Get-Content $_.FullName | python 1c.py }
-# Get-Content 1test-h.txt | python 1c.py
+# Get-ChildItem test-[a-h].txt | Sort-Object Name | ForEach-Object { Get-Content $_.FullName | python 1c.py }
+# Get-Content test-h.txt | python 1c.py
