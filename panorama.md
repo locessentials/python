@@ -17,9 +17,9 @@ El curso se divide en **unidades** que cubren diferentes temáticas:
 
 | **Unidad** | **Descripción** |
 | ---------- | --------------- |
-| **Unidad 1: Fundamentos**|  |
-| **Unidad 2: Matemáticas y algoritmos** | — |
-| **Unidad 3: Estructuras de datos**  | — |
+| **Unidad 1: Cheat Sheets**|  |
+| **Unidad 2: Estructuras de datos** | — |
+| **Unidad 3: Matemáticas y algoritmos**  | — |
 | **Unidad 4: Problemas** | — |
 | **Unidad 5: Proyectos** | — |
 
