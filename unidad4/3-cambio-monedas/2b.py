@@ -1,3 +1,5 @@
+# Cambio de monedas ilimitadas - Tabulación 1D
+
 n, amount = map(int, input().split())
 coins = list(map(int, input().split()))
 
