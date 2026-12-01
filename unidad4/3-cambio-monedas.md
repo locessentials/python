@@ -20,8 +20,8 @@ Esta sección reúne problemas de **cambio de monedas** (de *coin change* en ing
 | 2 | Cambio de monedas - cantidad ilimitada | Número de formas / combinaciones (sin importar el orden) | Tabulación en 2D y en 1D, y función para HackerRank |
 | 3 | Cambio de monedas - cantidad limitada | Número de formas / combinaciones (sin importar el orden) | Tabulación en 2D |
 | 4 | Mínimo número de monedas - cantidad limitada | Minimizar el número de monedas (cantidad limitada) | Tabulación en 2D, recursión con memorización |
-| 5 | Número de permutaciones (formas ordenadas) | Contar secuencias donde el orden sí importa (1 + 2 ≠ 2 + 1) | |
-| 6 | Reconstruir las monedas usadas | Recuperar qué monedas forman la solución (rastreo de elecciones) | Mínimo número de monedas, cambio de moneda (ambos con cantidades ilimitadas) |
+| 5 | Número de permutaciones (formas ordenadas) | Contar secuencias donde el orden sí importa (1 + 2 ≠ 2 + 1) | Tabulación en 1D |
+| 6 | Reconstruir las monedas usadas | Recuperar qué monedas forman la solución (rastreo de elecciones) | Mínimo número de monedas (cantidades ilimitadas y limitadas), cambio de moneda (cantidades ilimitadas) |
 
 ---
 
