@@ -12,7 +12,7 @@ for coin, limit in pairs_sorted:
     if coin <= amount and limit > 0:
         coins_used.append(coin)
         limits_used.append(limit)
-    elif coin > amount:
+    else:
         break
 
 matrix = []
@@ -22,8 +22,7 @@ columns = amount + 1
 
 # Base case
 for row in range(c+1):
-    new_row = [float("inf")] * columns
-    new_row[0] = 0
+    new_row = [0]+ [float("inf")] * columns
     matrix.append(new_row)
 
 # Tabulation

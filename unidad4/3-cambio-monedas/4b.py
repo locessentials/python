@@ -6,7 +6,7 @@ limits = list(map(int, input().split()))
 
 memo = {}
 
-def solve(idx, remaining):                          # idx = coin index, remaining = remaining amount
+def solve(idx, remaining):     # idx = coin index, remaining = remaining amount
     if remaining == 0:
         return 0
     if idx == len(coins):
